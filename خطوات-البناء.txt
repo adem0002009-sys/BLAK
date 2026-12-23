@@ -1,0 +1,44 @@
+BLAK — كيفاش تطلع IPA (5 خطوات، ~6 دقائق)
+==========================================
+
+التطبيق BLAK (SwiftUI) كيتبنى سحابياً على GitHub Actions (سيرفر Mac ديال Apple)
+وكيطلع ليك IPA غير موقّع. من بعد كتسينيه بـ ESign كيما العادة.
+
+
+1) دير ريبو جديد
+   - سير لـ github.com → New repository
+   - سمّيه: BLAK  ·  ختار Public (الأسهل: Actions مجاني بلا حدود على الريبو العام)
+   - Create repository
+
+2) حمّل الملفات
+   - ف الصفحة ديال الريبو: Add file → Upload files
+   - حلّ الـ zip اللي صيفطت ليك، واختار المجلد BLAK-ios-project كامل (بما فيه .github)
+   - دُزّه ف الخانة → Commit changes
+
+   ⚠️ إلا ما بانش ليك مجلد .github (مخبّي ف Windows/Mac) → دير الطريقة البديلة:
+      - Actions → set up a workflow yourself
+      - مسح كلشي اللي كاين، ولصق محتوى الملف «workflow-للنسخ.txt»
+      - Commit changes
+
+3) شغّل البناء
+   - تبويب Actions → «Build BLAK IPA» → Run workflow → Run workflow
+   - تسنّى 4-6 دقائق (العلامة كتولّي خضراء ✓)
+
+4) حمّل الـ IPA
+   - دخل لهاد الـ Run → لتحت ف «Artifacts» → حمّل BLAK-unsigned-ipa.zip
+   - حلّو → تلقى فيه BLAK.ipa
+
+5) سينيه ونصّبه
+   - صيفط BLAK.ipa لـ iPhone (Telegram / iCloud / AirDrop)
+   - ESign → Sign بنفس الشهادة → Install
+   - التطبيق جديد (com.blak.patchcenter) → كيتنصّب حدا BLAK القديم، ماشي فوقو.
+
+
+ملاحظات
+-------
+• كل مرة تبدّل شي حاجة ف الكود → commit → البناء كيعاود يدار وحدو.
+• باش تبدّل السميّة اللي كتبان تحت الأيقونة: BLAK/Resources/Info.plist → CFBundleDisplayName
+• الأيقونة: BLAK/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+• رقم النسخة: project.yml → CURRENT_PROJECT_VERSION (دابا 45)
+• الخلفية: blak-wall.imageset/blak-wall.jpg
+• الباتشات: BLAK/Core/Patch.swift
