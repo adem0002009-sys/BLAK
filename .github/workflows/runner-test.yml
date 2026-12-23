@@ -1,22 +1,22 @@
-name: Runner probe
+name: Runner probe 2
 
 on:
   workflow_dispatch:
 
 jobs:
-  m14:
-    runs-on: macos-14
+  ubu:
+    runs-on: ubuntu-latest
     steps:
-      - run: sw_vers
+      - run: uname -a
   m15:
     runs-on: macos-15
     steps:
       - run: sw_vers
-  mlatest:
-    runs-on: macos-latest
+  m26:
+    runs-on: macos-26
     steps:
       - run: sw_vers
-  m13:
-    runs-on: macos-13
+  m15i:
+    runs-on: macos-15-intel
     steps:
       - run: sw_vers
