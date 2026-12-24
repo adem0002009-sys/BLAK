@@ -10,7 +10,7 @@ struct BLAKSettingsSheet: View {
             List {
                 Section {
                     Toggle("Haptics", isOn: $store.haptics)
-                        .tint(BK.green)
+                        .tint(BK.red)
                 } header: {
                     Tracked(text: "FEEDBACK", size: 9, color: BK.dim, tracking: 1.4)
                 }
