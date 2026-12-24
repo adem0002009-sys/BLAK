@@ -16,7 +16,7 @@ enum PatchBridge {
     }
 
     static var appVersion: String {
-        (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String) ?? "3.7.9"
+        (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String) ?? "3.8.0"
     }
 
     static var buildNumber: String {
