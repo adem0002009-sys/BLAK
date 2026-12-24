@@ -20,12 +20,12 @@ enum BK {
     static var cardStroke: Color { cyan.opacity(0.22) }
 
     static var activeFill: LinearGradient {
-        LinearGradient(colors: [Color(red: 0.047, green: 0.133, blue: 0.110),
-                                Color(red: 0.020, green: 0.055, blue: 0.055)],
+        LinearGradient(colors: [Color(red: 0.290, green: 0.051, blue: 0.075),
+                                Color(red: 0.094, green: 0.020, blue: 0.031)],
                        startPoint: .top, endPoint: .bottom)
     }
 
-    static var activeStroke: Color { green.opacity(0.45) }
+    static var activeStroke: Color { red.opacity(0.55) }
 }
 
 /// نص صغير بحروف متباعدة (شكل الشاشات التقنية)
