@@ -220,13 +220,13 @@ struct BLAKRootView: View {
     private var readyBar: some View {
         HStack(spacing: 7) {
             Circle()
-                .fill(store.armedCount > 0 ? BK.green : BK.cyan)
+                .fill(store.armedCount > 0 ? BK.red : BK.cyan)
                 .frame(width: 6, height: 6)
-                .shadow(color: store.armedCount > 0 ? BK.green : BK.cyan, radius: 5)
+                .shadow(color: store.armedCount > 0 ? BK.red : BK.cyan, radius: 5)
             Text(readyText)
                 .font(.system(size: 8.4, weight: .heavy))
                 .tracking(1.5)
-                .foregroundColor(store.armedCount > 0 ? BK.green.opacity(0.85) : BK.dim)
+                .foregroundColor(store.armedCount > 0 ? BK.red.opacity(0.95) : BK.dim)
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
         }
